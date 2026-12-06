@@ -191,7 +191,7 @@ img.bare{background:transparent!important}
 .agate td:last-child{color:var(--mute)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--gut)}
 .two > *{padding-top:22px}
-#built .intro{font-size:17px;margin:10px 0 4px}
+#built .intro{font-size:17px;margin:10px 0 4px;max-width:70ch}
 
 /* columnist */
 .byline{display:flex;align-items:center;gap:14px;margin:6px 0 12px}
@@ -238,8 +238,9 @@ img.bare{background:transparent!important}
  .front > :nth-child(2){padding-left:0;border-left:0}
  .music-sites{grid-template-columns:repeat(2,minmax(0,1fr))}
  .music-sites .sec.band:nth-child(3){grid-column:1/-1;border-left:0;margin-left:0;padding-left:0;border-top:1px solid var(--hair)}
+ .two{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:720px){
+@media (max-width:599.98px){
  body{font-size:17px}
  .mast{grid-template-columns:1fr}
  .mast .dateline{text-align:left}
